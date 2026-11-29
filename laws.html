@@ -9,15 +9,34 @@
 <body>
   <div class="bg-grid"></div>
 
-  <!-- شريط التنقل الموحد -->
+  <div id="mobileDrawerBackdrop" class="mobile-drawer-backdrop"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="القائمة الجانبية">
+    <div class="drawer-header">
+      <strong>قائمة المنصة</strong>
+      <button type="button" id="drawerCloseBtn" class="drawer-close" aria-label="إغلاق القائمة">✕</button>
+    </div>
+    <div id="drawerUserArea"></div>
+    <ul class="drawer-nav">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="evolution.html">1. التطور والقدرات</a></li>
+      <li><a href="sectors.html">2. الصحة والتعليم والنقل</a></li>
+      <li><a href="economy.html">3. الصناعة والمال والوظائف</a></li>
+      <li><a href="ethics.html">4. الأخلاق والخصوصية</a></li>
+      <li><a href="laws.html">5. القوانين والفريق</a></li>
+    </ul>
+  </aside>
+
   <header class="navbar">
-    <a href="index.html" class="brand">
-      <div class="brand-icon">AI</div>
-      <div class="brand-text">
-        <h1>مدرسة عمرو عبد العزيز شعير</h1>
-        <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
-      </div>
-    </a>
+    <div class="nav-right-group">
+      <button type="button" id="hamburgerBtn" class="hamburger-btn" aria-label="فتح القائمة">☰</button>
+      <a href="index.html" class="brand">
+        <div class="brand-icon">AI</div>
+        <div class="brand-text">
+          <h1>مدرسة عمرو عبد العزيز شعير</h1>
+          <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
+        </div>
+      </a>
+    </div>
 
     <nav>
       <ul class="nav-links">
@@ -30,13 +49,12 @@
       </ul>
     </nav>
 
-    <div id="userBadgeArea"></div>
+    <div id="userBadgeArea" class="desktop-auth-area"></div>
   </header>
 
   <main class="container">
     <div id="protectedNotice"></div>
 
-    <!-- مقدمة المحور الخامس -->
     <section class="hero reveal visible" style="padding-bottom:2rem;">
       <div>
         <div class="school-pill">📜 المحور الخامس • 5- القوانين والتشريعات المنظمة للذكاء الاصطناعي</div>
@@ -46,7 +64,7 @@
           والأطر التنظيمية أداة أساسية لوضع حدود واضحة للمخاطر، وحماية البيانات الشخصية، وتنظيم
           الملكية الفكرية دون إعاقة البحث العلمي والابتكار المسؤول.
         </p>
-        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <div style="display:flex; gap:0.85rem; flex-wrap:wrap;">
           <a href="#lawsSection" class="btn-primary">الأطر القانونية والتشريعية</a>
           <a href="#teamSection" class="btn-outline">تنظيم الفريق والتسليم</a>
           <a href="index.html" class="btn-outline">العودة للرئيسية ←</a>
@@ -56,7 +74,7 @@
       <div class="card" style="padding:1.2rem;">
         <img
           class="card-img"
-          style="height:240px; margin-bottom:0.9rem;"
+          style="height:230px; margin-bottom:0.9rem;"
           src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80"
           alt="القوانين والتشريعات المنظمة للذكاء الاصطناعي"
         />
@@ -69,7 +87,6 @@
       </div>
     </section>
 
-    <!-- القوانين والتشريعات المنظمة -->
     <section id="lawsSection" class="reveal">
       <div class="section-header">
         <h3>أبرز القضايا القانونية والتشريعية في الذكاء الاصطناعي</h3>
@@ -118,11 +135,10 @@
       </div>
     </section>
 
-    <!-- تنظيم الفريق ومتطلبات المشروع والتسليم -->
     <section id="teamSection" class="reveal">
       <div class="section-header">
         <h3>تنظيم الفريق، معايير التقييم، وطريقة التسليم</h3>
-        <p>إرشادات العمل الجماعي والتسليم النهائي لمشروع مدرسة عمرو عبد العزيز شعير الثانوية.</p>
+        <p>إرشادات العمل الجماعي والتسليم النهائي لمشروع مدرسة عمرو عبد العزيز شعير الثانوية[cite: 1].</p>
       </div>
 
       <div class="cards-grid">
@@ -132,7 +148,7 @@
             <h4>أدوار واضحة وفهم كامل للمشروع</h4>
             <p>
               يختار الفريق قائداً (Team Leader) ويوزع المهام بوضوح بين الأعضاء. يشترك كل طالب
-              في البحث والموقع والعرض، ويكون قادراً على شرح ومناقشة كل جزء من المشروع بنفسه.
+              في البحث والموقع والعرض، ويكون قادراً على شرح ومناقشة كل جزء من المشروع بنفسه[cite: 1].
             </p>
           </div>
           <span style="color:var(--secondary); font-size:0.85rem; font-weight:700;">مشاركة فعلية ومناقشة شاملة</span>
@@ -145,7 +161,7 @@
             <p>
               يشمل التسليم بحثاً ورقياً (3000 إلى 5000 كلمة مع الأهداف والأهمية والمصادر)، وعرض
               PowerPoint (حوالي 15 شريحة)، وموقعاً إلكترونياً (5 إلى 6 صفحات مترابطة)، ويُقيّم
-              المشروع وفق 15 معياراً.
+              المشروع وفق 15 معياراً[cite: 1].
             </p>
           </div>
           <span style="color:var(--accent); font-size:0.85rem; font-weight:700;">تخطيط، مصادر، تحليل، تعاون، وعرض</span>
@@ -158,7 +174,7 @@
             <p>
               يُجمع المشروع كاملاً في ملف مضغوط واحد بصيغة ZIP يحتوي على: ملفات المشروعات
               الفردية الخمسة، وعرض PowerPoint، وملفات الموقع الإلكتروني، مع الاعتماد على مصادر
-              متعددة وفهم حقيقي للمحتوى.
+              متعددة وفهم حقيقي للمحتوى[cite: 1].
             </p>
           </div>
           <span style="color:var(--warning); font-size:0.85rem; font-weight:700;">توثيق المصادر وتجنب النسخ الأعمى</span>
@@ -196,11 +212,10 @@
               <td>مراجعة شاملة قبل التسليم واستعداد كل عضو للمناقشة</td>
             </tr>
           </tbody>
-        </table>
+        </table>[cite: 1]
       </div>
     </section>
 
-    <!-- اختبار تفاعلي للمحور الخامس -->
     <section class="card reveal" style="margin-top:2rem;">
       <span class="card-tag">🧪 اختبر فهمك للمحور الخامس</span>
       <h4>سؤال مراجعة حول التشريعات وتنظيم العمل في المشروع</h4>
@@ -213,7 +228,7 @@
           type="button"
           class="btn-outline"
           style="justify-content:flex-start; text-align:right;"
-          onclick="checkQuizAnswer(this, false, 'quiz5Feedback', 'الاعتماد على النسخ دون فهم أو مشاركة الجميع يعرّض الفريق للضعف أثناء المناقشة ومعايير التقييم.')"
+          onclick="checkQuizAnswer(this, false, 'quiz5Feedback', 'الاعتماد على النسخ دون فهم أو مراجعة المصادر أو توزيع الأدوار بين الأعضاء يعرّض الفريق للضعف أثناء المناقشة ومعايير التقييم.')"
         >
           أ) الاعتماد على نسخ نص جاهز دون مراجعة المصادر أو توزيع الأدوار بين الأعضاء
         </button>
