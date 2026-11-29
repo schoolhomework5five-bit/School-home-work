@@ -9,15 +9,34 @@
 <body>
   <div class="bg-grid"></div>
 
-  <!-- شريط التنقل الموحد -->
+  <div id="mobileDrawerBackdrop" class="mobile-drawer-backdrop"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="القائمة الجانبية">
+    <div class="drawer-header">
+      <strong>قائمة المنصة</strong>
+      <button type="button" id="drawerCloseBtn" class="drawer-close" aria-label="إغلاق القائمة">✕</button>
+    </div>
+    <div id="drawerUserArea"></div>
+    <ul class="drawer-nav">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="evolution.html">1. التطور والقدرات</a></li>
+      <li><a href="sectors.html">2. الصحة والتعليم والنقل</a></li>
+      <li><a href="economy.html">3. الصناعة والمال والوظائف</a></li>
+      <li><a href="ethics.html">4. الأخلاق والخصوصية</a></li>
+      <li><a href="laws.html">5. القوانين والفريق</a></li>
+    </ul>
+  </aside>
+
   <header class="navbar">
-    <a href="index.html" class="brand">
-      <div class="brand-icon">AI</div>
-      <div class="brand-text">
-        <h1>مدرسة عمرو عبد العزيز شعير</h1>
-        <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
-      </div>
-    </a>
+    <div class="nav-right-group">
+      <button type="button" id="hamburgerBtn" class="hamburger-btn" aria-label="فتح القائمة">☰</button>
+      <a href="index.html" class="brand">
+        <div class="brand-icon">AI</div>
+        <div class="brand-text">
+          <h1>مدرسة عمرو عبد العزيز شعير</h1>
+          <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
+        </div>
+      </a>
+    </div>
 
     <nav>
       <ul class="nav-links">
@@ -30,13 +49,12 @@
       </ul>
     </nav>
 
-    <div id="userBadgeArea"></div>
+    <div id="userBadgeArea" class="desktop-auth-area"></div>
   </header>
 
   <main class="container">
     <div id="protectedNotice"></div>
 
-    <!-- مقدمة المحور الثاني -->
     <section class="hero reveal visible" style="padding-bottom:2rem;">
       <div>
         <div class="school-pill">🏥 المحور الثاني • 2- تأثيره في الصحة والتعليم والنقل</div>
@@ -46,7 +64,7 @@
           التي تمس حياة الإنسان مباشرة. في هذا المحور ندرس تطبيقاته في الطب والتشخيص، وتخصيص
           العملية التعليمية، وتطوير شبكات النقل الذكي مع موازنة المكاسب بالمخاطر.
         </p>
-        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <div style="display:flex; gap:0.85rem; flex-wrap:wrap;">
           <a href="#healthSection" class="btn-primary">القطاع الصحي</a>
           <a href="#eduSection" class="btn-outline">القطاع التعليمي</a>
           <a href="#transportSection" class="btn-outline">قطاع النقل</a>
@@ -56,7 +74,7 @@
       <div class="card" style="padding:1.2rem;">
         <img
           class="card-img"
-          style="height:240px; margin-bottom:0.9rem;"
+          style="height:230px; margin-bottom:0.9rem;"
           src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80"
           alt="تطبيقات الذكاء الاصطناعي في القطاعات الحيوية"
         />
@@ -69,7 +87,6 @@
       </div>
     </section>
 
-    <!-- أولاً: قطاع الصحة -->
     <section id="healthSection" class="reveal">
       <div class="section-header">
         <h3>1. تأثير الذكاء الاصطناعي في قطاع الصحة</h3>
@@ -117,7 +134,6 @@
       </div>
     </section>
 
-    <!-- ثانياً: قطاع التعليم -->
     <section id="eduSection" class="reveal">
       <div class="section-header">
         <h3>2. تأثير الذكاء الاصطناعي في قطاع التعليم</h3>
@@ -163,7 +179,6 @@
       </div>
     </section>
 
-    <!-- ثالثاً: قطاع النقل -->
     <section id="transportSection" class="reveal">
       <div class="section-header">
         <h3>3. تأثير الذكاء الاصطناعي في قطاع النقل</h3>
@@ -211,7 +226,6 @@
       </div>
     </section>
 
-    <!-- جدول مقارنة القطاعات الثلاثة -->
     <section class="reveal">
       <div class="section-header">
         <h3>مقارنة شاملة بين الصحة والتعليم والنقل</h3>
@@ -252,7 +266,6 @@
       </div>
     </section>
 
-    <!-- اختبار تفاعلي للمحور الثاني -->
     <section class="card reveal" style="margin-top:2rem;">
       <span class="card-tag">🧪 اختبر فهمك للمحور الثاني</span>
       <h4>سؤال مراجعة حول التعليم والذكاء الاصطناعي</h4>
