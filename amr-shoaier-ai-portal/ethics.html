@@ -1,1 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحور الرابع: التحيز والخصوصية والشفافية والمسؤولية | مدرسة عمرو عبد العزيز شعير</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
 
+  <!-- شريط التنقل الموحد -->
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <div class="brand-icon">AI</div>
+      <div class="brand-text">
+        <h1>مدرسة عمرو عبد العزيز شعير</h1>
+        <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
+      </div>
+    </a>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="evolution.html">1. التطور والقدرات</a></li>
+        <li><a href="sectors.html">2. الصحة والتعليم والنقل</a></li>
+        <li><a href="economy.html">3. الصناعة والمال والوظائف</a></li>
+        <li><a href="ethics.html">4. الأخلاق والخصوصية</a></li>
+        <li><a href="laws.html">5. القوانين والفريق</a></li>
+      </ul>
+    </nav>
+
+    <div id="userBadgeArea"></div>
+  </header>
+
+  <main class="container">
+    <div id="protectedNotice"></div>
+
+    <!-- مقدمة المحور الرابع -->
+    <section class="hero reveal visible" style="padding-bottom:2rem;">
+      <div>
+        <div class="school-pill">⚖️ المحور الرابع • 4- التحيز والخصوصية والشفافية والمسؤولية</div>
+        <h2>لماذا لا تكفي الكفاءة التقنية وحدها دون أخلاقيات واضحة وحماية للإنسان؟</h2>
+        <p>
+          كلما ازداد اعتماد المجتمعات على أنظمة الذكاء الاصطناعي في التقييم والترشيح واتخاذ
+          القرارات، أصبحت القضايا الأخلاقية محورية؛ فالنموذج الذي يتعلم من بيانات متحيزة أو يفتقر
+          إلى الشفافية أو ينتهك الخصوصية قد يلحق ضرراً حقيقياً بالأفراد والمؤسسات.
+        </p>
+        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="#biasSection" class="btn-primary">التحيز والخصوصية</a>
+          <a href="#transparencySection" class="btn-outline">الشفافية والمسؤولية</a>
+          <a href="laws.html" class="btn-outline">المحور الخامس: القوانين ←</a>
+        </div>
+      </div>
+
+      <div class="card" style="padding:1.2rem;">
+        <img
+          class="card-img"
+          style="height:240px; margin-bottom:0.9rem;"
+          src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80"
+          alt="الشفافية والخصوصية والمسؤولية في الذكاء الاصطناعي"
+        />
+        <span class="card-tag">ركيزة أخلاقية</span>
+        <h4 style="margin-bottom:0.4rem;">الذكاء الاصطناعي الجدير بالثقة</h4>
+        <p style="margin:0; font-size:0.9rem;">
+          الثقة في الأنظمة الذكية تُبنى عبر بيانات عادلة ومتوازنة، واحترام خصوصية المستخدمين،
+          وإمكانية تفسير المخرجات، ووجود جهة بشرية واضحة تتحمل المسؤولية النهائية.
+        </p>
+      </div>
+    </section>
+
+    <!-- التحيز والخصوصية -->
+    <section id="biasSection" class="reveal">
+      <div class="section-header">
+        <h3>1. التحيز الخوارزمي والخصوصية</h3>
+        <p>كيف تنشأ عدم العدالة من البيانات والممارسات، وكيف نحمي معلومات الناس؟</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div>
+            <span class="card-tag">التحيز الخوارزمي (Algorithmic Bias)</span>
+            <h4>عندما تعكس الخوارزميات تحيزات سابقة أو ناقصة</h4>
+            <p>
+              لا يخلق النموذج التحيز من فراغ؛ بل قد يرثه من بيانات تدريب تاريخية غير متوازنة، أو من
+              عدم تمثيل فئات معينة بشكل كافٍ، أو من اختيار مؤشرات غير عادلة للقياس. وقد يؤدي ذلك
+              إلى نتائج غير منصفة في التوظيف أو التقييم أو الترشيح.
+            </p>
+          </div>
+          <span style="color:var(--secondary); font-size:0.85rem; font-weight:700;">المعالجة: تنويع البيانات واختبار العدالة</span>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="card-tag">الخصوصية وحماية البيانات</span>
+            <h4>منع التسريب والاستغلال غير المصرح به</h4>
+            <p>
+              تعتمد النماذج الحديثة غالباً على كميات كبيرة من البيانات التي قد تتضمن معلومات شخصية
+              أو حساسة. حماية الخصوصية تتطلب تقليل جمع البيانات غير الضرورية، وإخفاء الهوية
+              والتشفير، والحصول على موافقة واضحة ومستنيرة.
+            </p>
+          </div>
+          <span style="color:var(--accent); font-size:0.85rem; font-weight:700;">المعالجة: تقليل البيانات والتشفير والحوكمة</span>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="card-tag">إعادة التعرف والمحتوى المزيف</span>
+            <h4>مخاطر انتحال الهوية والتضليل المعلوماتي</h4>
+            <p>
+              قد يُساء استخدام أدوات التوليد الصوتي والمرئي والنصي في إنشاء محتوى مضلل أو انتحال
+              شخصيات، مما يرفع الحاجة إلى الوعي الرقمي، والتحقق من المصادر، وتطوير آليات كشف
+              التلاعب وتحديد مصدر المحتوى.
+            </p>
+          </div>
+          <span style="color:var(--warning); font-size:0.85rem; font-weight:700;">المعالجة: التحقق النقدي والشفافية الرقمية</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- الشفافية والمسؤولية -->
+    <section id="transparencySection" class="reveal">
+      <div class="section-header">
+        <h3>2. الشفافية والمسؤولية</h3>
+        <p>لماذا نحتاج إلى فهم كيفية وصول النظام لقراره، ومن يتحمل التبعات؟</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div>
+            <span class="card-tag">الشفافية وقابلية التفسير (Explainability)</span>
+            <h4>فتح «الصندوق الأسود» في القرارات الحساسة</h4>
+            <p>
+              في بعض الشبكات العصبية العميقة يصعب تتبع كيف تفاعلت ملايين الأوزان للوصول إلى نتيجة
+              بعينها. عندما يتعلق الأمر بقرارات تؤثر على حياة الأفراد أو حقوقهم، تصبح الشفافية
+              وتوضيح العوامل المؤثرة أمراً ضرورياً للمراجعة والتصحيح.
+            </p>
+          </div>
+          <span style="color:var(--secondary); font-size:0.85rem; font-weight:700;">المعالجة: أدوات التفسير وتوثيق النماذج</span>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="card-tag">المسؤولية والمساءلة (Accountability)</span>
+            <h4>الآلة لا تُساءل أخلاقياً أو قانونياً كالإنسان</h4>
+            <p>
+              النظام البرمجي لا يمتلك نية أو ضميراً أو إرادة مستقلة؛ لذا تظل المسؤولية موزعة
+              بوضوح بين مطوري النظام، ومزودي البيانات، والجهات المشغلة، والمستخدمين بحسب دور كل
+              منهم في تصميم المنظومة أو نشرها أو استخدامها.
+            </p>
+          </div>
+          <span style="color:var(--accent); font-size:0.85rem; font-weight:700;">المعالجة: إشراف بشري ومسارات مساءلة واضحة</span>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="card-tag">أخلاقيات البحث والاستخدام</span>
+            <h4>الأمانة العلمية واحترام الملكية والجهد</h4>
+            <p>
+              تتجلى المسؤولية الأخلاقية للطالب والباحث في توثيق المصادر بدقة، وعدم نسبة عمل
+              أو نص مولّد آلياً كجهد ذاتي دون مراجعة وفهم حقيقي، والالتزام بالاستخدام المسؤول
+              في كل مراحل المشروع.
+            </p>
+          </div>
+          <span style="color:var(--warning); font-size:0.85rem; font-weight:700;">المعالجة: توثيق المصادر والمشاركة الحقيقية</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- جدول مقارنة المحور الرابع -->
+    <section class="reveal">
+      <div class="section-header">
+        <h3>جدول القضايا الأخلاقية وضوابط الحد منها</h3>
+        <p>مرجع سريع يساعد الفريق في ربط التحيز والخصوصية والشفافية والمسؤولية بأمثلة واضحة.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>المحور الفرعي</th>
+              <th>المشكلة الأساسية</th>
+              <th>الأثر المحتمل</th>
+              <th>إجراء الحد من المخاطر</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>التحيز</strong></td>
+              <td>بيانات تدريب غير متوازنة أو ناقصة التمثيل</td>
+              <td>نتائج غير عادلة أو تمييز غير مقصود</td>
+              <td>مراجعة البيانات، تنويع العينات، واختبار الأداء عبر الفئات</td>
+            </tr>
+            <tr>
+              <td><strong>الخصوصية</strong></td>
+              <td>جمع أو كشف بيانات شخصية وحساسة دون ضوابط</td>
+              <td>انتهاك سرية الأفراد أو إساءة استخدام البيانات</td>
+              <td>تطبيق تقليل البيانات، التشفير، وضوابط الوصول والصلاحيات</td>
+            </tr>
+            <tr>
+              <td><strong>الشفافية</strong></td>
+              <td>صعوبة تفسير مخرجات النماذج المعقدة</td>
+              <td>صعوبة اكتشاف الأخطاء أو الطعن في قرارات خاطئة</td>
+              <td>توفير تفسيرات مبسطة، توثيق البيانات، واختبار المخرجات</td>
+            </tr>
+            <tr>
+              <td><strong>المسؤولية</strong></td>
+              <td>غموض الجهة المسؤولة عند حدوث خطأ أو ضرر</td>
+              <td>تشتت المساءلة وضعف الرقابة الفعلية</td>
+              <td>تحديد أدوار واضحة، إشراف بشري، ومراجعة دورية للأنظمة</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- اختبار تفاعلي للمحور الرابع -->
+    <section class="card reveal" style="margin-top:2rem;">
+      <span class="card-tag">🧪 اختبر فهمك للمحور الرابع</span>
+      <h4>سؤال مراجعة حول التحيز والشفافية والمسؤولية</h4>
+      <p>
+        إذا اعتمد نظام آلي لتقييم طلبات أو بيانات على سجل تاريخي يمثل فئة واحدة فقط، فما الخطر
+        الأبرز الذي قد يظهر؟
+      </p>
+
+      <div style="display:flex; flex-direction:column; gap:0.75rem;">
+        <button
+          type="button"
+          class="btn-outline"
+          style="justify-content:flex-start; text-align:right;"
+          onclick="checkQuizAnswer(this, false, 'quiz4Feedback', 'البيانات غير المتوازنة لا تضمن عدالة تلقائية؛ بل قد تؤدي إلى تحيز في النتائج تجاه فئات أخرى.')"
+        >
+          أ) ضمان عدالة مطلقة لجميع الفئات دون الحاجة لأي مراجعة أو اختبار
+        </button>
+
+        <button
+          type="button"
+          class="btn-outline"
+          style="justify-content:flex-start; text-align:right;"
+          onclick="checkQuizAnswer(this, true, 'quiz4Feedback', 'عدم التوازن أو نقص التمثيل في بيانات التدريب يُعد سبباً رئيسياً لظهور التحيز الخوارزمي وعدم دقة التعميم على الفئات الأخرى.')"
+        >
+          ب) ظهور تحيز خوارزمي قد يضر بالفئات غير الممثلة جيداً في البيانات أو يضعف دقة التعميم
+        </button>
+
+        <button
+          type="button"
+          class="btn-outline"
+          style="justify-content:flex-start; text-align:right;"
+          onclick="checkQuizAnswer(this, false, 'quiz4Feedback', 'البيانات غير المتوازنة تؤثر على العدالة ودقة التعميم، ولا تمنع الخوارزمية من إصدار مخرجات.')"
+        >
+          ج) توقف الخوارزمية عن معالجة أي أرقام أو نصوص تلقائياً
+        </button>
+      </div>
+
+      <div id="quiz4Feedback" class="auth-status"></div>
+
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-top:1.8rem; padding-top:1.2rem; border-top:1px solid var(--border-glass);">
+        <a href="economy.html" class="btn-outline">→ المحور الثالث: الصناعة والمال والوظائف</a>
+        <a href="laws.html" class="btn-primary">المحور الخامس: القوانين والفريق ←</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      منصة مشروع البحث العلمي • <strong>مدرسة عمرو عبد العزيز شعير</strong> • الصف الثاني الثانوي — مادة البرمجة والذكاء الاصطناعي
+    </p>
+  </footer>
+
+  <script type="module" src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
