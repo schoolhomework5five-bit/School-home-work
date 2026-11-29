@@ -9,15 +9,34 @@
 <body>
   <div class="bg-grid"></div>
 
-  <!-- شريط التنقل الموحد -->
+  <div id="mobileDrawerBackdrop" class="mobile-drawer-backdrop"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="القائمة الجانبية">
+    <div class="drawer-header">
+      <strong>قائمة المنصة</strong>
+      <button type="button" id="drawerCloseBtn" class="drawer-close" aria-label="إغلاق القائمة">✕</button>
+    </div>
+    <div id="drawerUserArea"></div>
+    <ul class="drawer-nav">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="evolution.html">1. التطور والقدرات</a></li>
+      <li><a href="sectors.html">2. الصحة والتعليم والنقل</a></li>
+      <li><a href="economy.html">3. الصناعة والمال والوظائف</a></li>
+      <li><a href="ethics.html">4. الأخلاق والخصوصية</a></li>
+      <li><a href="laws.html">5. القوانين والفريق</a></li>
+    </ul>
+  </aside>
+
   <header class="navbar">
-    <a href="index.html" class="brand">
-      <div class="brand-icon">AI</div>
-      <div class="brand-text">
-        <h1>مدرسة عمرو عبد العزيز شعير</h1>
-        <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
-      </div>
-    </a>
+    <div class="nav-right-group">
+      <button type="button" id="hamburgerBtn" class="hamburger-btn" aria-label="فتح القائمة">☰</button>
+      <a href="index.html" class="brand">
+        <div class="brand-icon">AI</div>
+        <div class="brand-text">
+          <h1>مدرسة عمرو عبد العزيز شعير</h1>
+          <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
+        </div>
+      </a>
+    </div>
 
     <nav>
       <ul class="nav-links">
@@ -30,13 +49,12 @@
       </ul>
     </nav>
 
-    <div id="userBadgeArea"></div>
+    <div id="userBadgeArea" class="desktop-auth-area"></div>
   </header>
 
   <main class="container">
     <div id="protectedNotice"></div>
 
-    <!-- مقدمة المحور الأول -->
     <section class="hero reveal visible" style="padding-bottom:2rem;">
       <div>
         <div class="school-pill">📘 المحور الأول • 1- تطور الذكاء الاصطناعي وحدود قدراته</div>
@@ -46,17 +64,17 @@
           أو الوعي الإنساني الحقيقي. في هذا المحور نستعرض المراحل التاريخية الكبرى، العمارة التقنية
           الحديثة، والقيود العلمية التي تحد من وصوله إلى ذكاء عام شامل.
         </p>
-        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <div style="display:flex; gap:0.85rem; flex-wrap:wrap;">
           <a href="#timelineSection" class="btn-primary">الخط الزمني للتطور</a>
           <a href="#limitsSection" class="btn-outline">حدود القدرات الحالية</a>
-          <a href="sectors.html" class="btn-outline">الانتقال للمحور الثاني ←</a>
+          <a href="sectors.html" class="btn-outline">المحور الثاني ←</a>
         </div>
       </div>
 
       <div class="card" style="padding:1.2rem;">
         <img
           class="card-img"
-          style="height:240px; margin-bottom:0.9rem;"
+          style="height:230px; margin-bottom:0.9rem;"
           src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1000&q=80"
           alt="شبكات الذكاء الاصطناعي والبيانات"
         />
@@ -69,7 +87,6 @@
       </div>
     </section>
 
-    <!-- الخط الزمني لتطور الذكاء الاصطناعي -->
     <section id="timelineSection" class="reveal">
       <div class="section-header">
         <h3>المراحل التاريخية لتطور الذكاء الاصطناعي</h3>
@@ -109,7 +126,6 @@
       </div>
     </section>
 
-    <!-- حدود قدرات الذكاء الاصطناعي -->
     <section id="limitsSection" class="reveal">
       <div class="section-header">
         <h3>حدود قدرات الذكاء الاصطناعي الحالية</h3>
@@ -123,8 +139,8 @@
             <h4>الهلوسة المعلوماتية (Hallucinations)</h4>
             <p>
               لأن النماذج التوليدية تتنبأ بالاحتمالات اللغوية بناءً على أنماط التدريب، قد تولد معلومات
-              أو مراجع تبدو مقنعة في صياغتها لكنها غير دقيقة واقعياً؛ لذلك يشدد دليل المشروع على التحقق
-              من مصادر متعددة وعدم الاعتماد الأعمى على مخرجات الذكاء الاصطناعي.
+              أو مراجع تبدو مقنعة في صياغتها لكنها غير دقيقة واقعياً؛ لذلك يجب التحقق من مصادر متعددة
+              وعدم الاعتماد الأعمى على مخرجات الذكاء الاصطناعي.
             </p>
           </div>
           <span style="color:var(--warning); font-size:0.85rem; font-weight:700;">الحل: المراجعة والتحقق من المصادر</span>
@@ -156,7 +172,6 @@
       </div>
     </section>
 
-    <!-- جدول مقارنة المراحل -->
     <section class="reveal">
       <div class="section-header">
         <h3>مقارنة تحليلية بين مراحل تطور الذكاء الاصطناعي</h3>
@@ -197,7 +212,6 @@
       </div>
     </section>
 
-    <!-- اختبار تفاعلي سريع للمحور الأول -->
     <section class="card reveal" style="margin-top:2rem;">
       <span class="card-tag">🧪 اختبر فهمك للمحور الأول</span>
       <h4>سؤال مراجعة للفريق والمناقشة</h4>
