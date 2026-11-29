@@ -9,15 +9,39 @@
 <body>
   <div class="bg-grid"></div>
 
+  <!-- القائمة الجانبية للموبايل (تفتح من اليمين) -->
+  <div id="mobileDrawerBackdrop" class="mobile-drawer-backdrop"></div>
+
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="القائمة الجانبية">
+    <div class="drawer-header">
+      <strong>قائمة المنصة</strong>
+      <button type="button" id="drawerCloseBtn" class="drawer-close" aria-label="إغلاق القائمة">✕</button>
+    </div>
+
+    <div id="drawerUserArea"></div>
+
+    <ul class="drawer-nav">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="evolution.html">1. التطور والقدرات</a></li>
+      <li><a href="sectors.html">2. الصحة والتعليم والنقل</a></li>
+      <li><a href="economy.html">3. الصناعة والمال والوظائف</a></li>
+      <li><a href="ethics.html">4. الأخلاق والخصوصية</a></li>
+      <li><a href="laws.html">5. القوانين والفريق</a></li>
+    </ul>
+  </aside>
+
   <!-- شريط التنقل الموحد -->
   <header class="navbar">
-    <a href="index.html" class="brand">
-      <div class="brand-icon">AI</div>
-      <div class="brand-text">
-        <h1>مدرسة عمرو عبد العزيز شعير</h1>
-        <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
-      </div>
-    </a>
+    <div class="nav-right-group">
+      <button type="button" id="hamburgerBtn" class="hamburger-btn" aria-label="فتح القائمة">☰</button>
+      <a href="index.html" class="brand">
+        <div class="brand-icon">AI</div>
+        <div class="brand-text">
+          <h1>مدرسة عمرو عبد العزيز شعير</h1>
+          <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
+        </div>
+      </a>
+    </div>
 
     <nav>
       <ul class="nav-links">
@@ -30,7 +54,7 @@
       </ul>
     </nav>
 
-    <div id="userBadgeArea"></div>
+    <div id="userBadgeArea" class="desktop-auth-area"></div>
   </header>
 
   <main class="container">
@@ -45,12 +69,12 @@
           في خطة المشروع مع نظام دخول حقيقي ومتابعة منظمة لمراحل التنفيذ.
         </p>
 
-        <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:2rem;">
+        <div style="display:flex; gap:0.9rem; flex-wrap:wrap; margin-bottom:1.8rem;">
           <a href="#axesSection" class="btn-primary">استكشف المحاور الخمسة</a>
           <a href="laws.html#teamSection" class="btn-outline">مراحل المشروع والفريق</a>
         </div>
 
-        <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr); gap:1rem; margin-bottom:0;">
+        <div class="cards-grid hero-stats-grid">
           <div class="card" style="padding:1rem;">
             <span class="card-tag">المخرجات</span>
             <h4 style="font-size:1rem; margin-bottom:0.2rem;">6 صفحات + بحث + عرض</h4>
@@ -69,11 +93,14 @@
         </div>
       </div>
 
-      <!-- بطاقة تسجيل الدخول الحقيقي -->
+      <!-- يظهر بعد تسجيل الدخول بدلاً من بطاقة تسجيل الدخول -->
+      <div id="loggedInBanner" style="display:none;" class="reveal visible"></div>
+
+      <!-- بطاقة تسجيل الدخول الحقيقي (تختفي تلقائياً بعد تسجيل الدخول) -->
       <aside id="authSection" class="auth-card reveal visible">
         <span class="card-tag">🔐 بوابة الدخول الحقيقي</span>
-        <h3 style="font-size:1.35rem; font-weight:800; margin-bottom:0.3rem;">دخول أعضاء الفريق والطلاب</h3>
-        <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:1.2rem;">
+        <h3 style="font-size:1.3rem; font-weight:800; margin-bottom:0.3rem;">تسجيل الدخول / إنشاء حساب</h3>
+        <p style="color:var(--text-muted); font-size:0.86rem; margin-bottom:1.1rem;">
           سجّل دخولك أو أنشئ حساباً جديداً للوصول إلى صفحات البحث والاختبارات التفاعلية.
         </p>
 
@@ -84,23 +111,19 @@
 
         <form id="authForm">
           <div class="form-group" id="nameGroup" style="display:none;">
-            <label for="authName">الاسم الثلاثي للطالب / الباحث</label>
-            <input type="text" id="authName" placeholder="اكتب الاسم الثلاثي" />
+            <label for="authName">الاسم</label>
+            <input type="text" id="authName" placeholder="اكتب اسمك" />
           </div>
 
-          <div class="form-group" id="roleGroup" style="display:none;">
-            <label for="authRole">الدور في فريق المشروع</label>
-            <select id="authRole">
-              <option value="قائد الفريق (Team Leader)">قائد الفريق (Team Leader)</option>
-              <option value="باحث ومعد المحتوى العلمي">باحث ومعد المحتوى العلمي</option>
-              <option value="مطور ومصمم الموقع الإلكتروني">مطور ومصمم الموقع الإلكتروني</option>
-              <option value="مصمم عرض PowerPoint والنتائج">مصمم عرض PowerPoint والنتائج</option>
-            </select>
+          <div class="form-group" id="roleCodeGroup" style="display:none;">
+            <label for="authRoleCode">ما تخصصك في المشروع؟ (أدخل الكود - اختياري)</label>
+            <input type="text" id="authRoleCode" placeholder="اتركه فارغاً للدخول كـ متفرج" />
+            <span class="field-hint">لو معك كود تخصص اكتبه، ولو زائر/متفرج سيبه فاضي.</span>
           </div>
 
           <div class="form-group">
             <label for="authEmail">البريد الإلكتروني</label>
-            <input type="email" id="authEmail" required placeholder="student@shoaier-school.edu.eg" />
+            <input type="email" id="authEmail" required placeholder="name@example.com" />
           </div>
 
           <div class="form-group">
@@ -181,7 +204,7 @@
     <section class="reveal">
       <div class="section-header">
         <h3>مراحل تنفيذ المشروع والجدول الزمني</h3>
-        <p>خطة العمل المعتمدة لتنفيذ البحث الورقي، عرض PowerPoint، والموقع الإلكتروني المتكامل[cite: 1].</p>
+        <p>خطة العمل المعتمدة لتنفيذ البحث الورقي، عرض PowerPoint، والموقع الإلكتروني المتكامل.</p>
       </div>
 
       <div class="table-wrap">
@@ -223,7 +246,7 @@
               <td><strong>العرض والمناقشة</strong></td>
               <td>16 – 31 مارس</td>
               <td>16 – 31 مارس</td>
-              <td>تسليم ملف ZIP النهائي ومناقشة كل عضو في تفاصيل المشروع[cite: 1]</td>
+              <td>تسليم ملف ZIP النهائي ومناقشة كل عضو في تفاصيل المشروع</td>
             </tr>
           </tbody>
         </table>
@@ -233,7 +256,7 @@
 
   <footer>
     <p>
-      منصة مشروع البحث العلمي • <strong>مدرسة عمرو عبد العزيز شعير</strong> • الصف الثاني الثانوي — مادة البرمجة والذكاء الاصطناعي[cite: 1]
+      منصة مشروع البحث العلمي • <strong>مدرسة عمرو عبد العزيز شعير</strong> • الصف الثاني الثانوي — مادة البرمجة والذكاء الاصطناعي
     </p>
   </footer>
 
