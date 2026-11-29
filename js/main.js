@@ -1,10 +1,9 @@
 // ==========================================================================
-// التفاعلات والأنيميشن - منصة مدرسة عمرو عبد العزيز شعير
-// الصف الثاني الثانوي - مادة البرمجة والذكاء الاصطناعي
+// التفاعلات والأنيميشن والقائمة الجانبية - مدرسة عمرو عبد العزيز شعير
 // ==========================================================================
 
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. أنيميشن ظهور العناصر تدريجياً عند التمرير (Scroll Reveal)
+  // 1. أنيميشن ظهور العناصر تدريجياً عند التمرير
   const reveals = document.querySelectorAll(".reveal");
   if (reveals.length > 0) {
     const observer = new IntersectionObserver(
@@ -15,14 +14,14 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.1 }
     );
     reveals.forEach((el) => observer.observe(el));
   }
 
-  // 2. تمييز رابط الصفحة الحالية في شريط التنقل
+  // 2. تمييز رابط الصفحة الحالية في القوائم
   const currentFile = window.location.pathname.split("/").pop() || "index.html";
-  document.querySelectorAll(".nav-links a").forEach((link) => {
+  document.querySelectorAll(".nav-links a, .drawer-nav a").forEach((link) => {
     const href = link.getAttribute("href");
     if (href === currentFile) {
       link.classList.add("active");
@@ -30,9 +29,37 @@ document.addEventListener("DOMContentLoaded", () => {
       link.classList.remove("active");
     }
   });
+
+  // 3. قائمة الثلاث شرطات الجانبية للموبايل (تفتح من اليمين)
+  const menuBtn = document.getElementById("hamburgerBtn");
+  const drawer = document.getElementById("mobileDrawer");
+  const backdrop = document.getElementById("mobileDrawerBackdrop");
+  const closeBtn = document.getElementById("drawerCloseBtn");
+
+  function openDrawer() {
+    drawer?.classList.add("open");
+    backdrop?.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeDrawer() {
+    drawer?.classList.remove("open");
+    backdrop?.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  window.closeMobileDrawer = closeDrawer;
+
+  menuBtn?.addEventListener("click", openDrawer);
+  closeBtn?.addEventListener("click", closeDrawer);
+  backdrop?.addEventListener("click", closeDrawer);
+
+  drawer?.querySelectorAll(".drawer-nav a").forEach((a) => {
+    a.addEventListener("click", closeDrawer);
+  });
 });
 
-// 3. دالة تصحيح الأسئلة التفاعلية في صفحات المحاور
+// 4. تصحيح الأسئلة التفاعلية في المحاور
 window.checkQuizAnswer = function (btn, isCorrect, feedbackId, explanation) {
   const box = document.getElementById(feedbackId);
   const parent = btn.parentElement;
