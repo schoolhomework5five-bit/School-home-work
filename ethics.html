@@ -9,15 +9,34 @@
 <body>
   <div class="bg-grid"></div>
 
-  <!-- شريط التنقل الموحد -->
+  <div id="mobileDrawerBackdrop" class="mobile-drawer-backdrop"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="القائمة الجانبية">
+    <div class="drawer-header">
+      <strong>قائمة المنصة</strong>
+      <button type="button" id="drawerCloseBtn" class="drawer-close" aria-label="إغلاق القائمة">✕</button>
+    </div>
+    <div id="drawerUserArea"></div>
+    <ul class="drawer-nav">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="evolution.html">1. التطور والقدرات</a></li>
+      <li><a href="sectors.html">2. الصحة والتعليم والنقل</a></li>
+      <li><a href="economy.html">3. الصناعة والمال والوظائف</a></li>
+      <li><a href="ethics.html">4. الأخلاق والخصوصية</a></li>
+      <li><a href="laws.html">5. القوانين والفريق</a></li>
+    </ul>
+  </aside>
+
   <header class="navbar">
-    <a href="index.html" class="brand">
-      <div class="brand-icon">AI</div>
-      <div class="brand-text">
-        <h1>مدرسة عمرو عبد العزيز شعير</h1>
-        <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
-      </div>
-    </a>
+    <div class="nav-right-group">
+      <button type="button" id="hamburgerBtn" class="hamburger-btn" aria-label="فتح القائمة">☰</button>
+      <a href="index.html" class="brand">
+        <div class="brand-icon">AI</div>
+        <div class="brand-text">
+          <h1>مدرسة عمرو عبد العزيز شعير</h1>
+          <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
+        </div>
+      </a>
+    </div>
 
     <nav>
       <ul class="nav-links">
@@ -30,13 +49,12 @@
       </ul>
     </nav>
 
-    <div id="userBadgeArea"></div>
+    <div id="userBadgeArea" class="desktop-auth-area"></div>
   </header>
 
   <main class="container">
     <div id="protectedNotice"></div>
 
-    <!-- مقدمة المحور الرابع -->
     <section class="hero reveal visible" style="padding-bottom:2rem;">
       <div>
         <div class="school-pill">⚖️ المحور الرابع • 4- التحيز والخصوصية والشفافية والمسؤولية</div>
@@ -46,7 +64,7 @@
           القرارات، أصبحت القضايا الأخلاقية محورية؛ فالنموذج الذي يتعلم من بيانات متحيزة أو يفتقر
           إلى الشفافية أو ينتهك الخصوصية قد يلحق ضرراً حقيقياً بالأفراد والمؤسسات.
         </p>
-        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <div style="display:flex; gap:0.85rem; flex-wrap:wrap;">
           <a href="#biasSection" class="btn-primary">التحيز والخصوصية</a>
           <a href="#transparencySection" class="btn-outline">الشفافية والمسؤولية</a>
           <a href="laws.html" class="btn-outline">المحور الخامس: القوانين ←</a>
@@ -56,7 +74,7 @@
       <div class="card" style="padding:1.2rem;">
         <img
           class="card-img"
-          style="height:240px; margin-bottom:0.9rem;"
+          style="height:230px; margin-bottom:0.9rem;"
           src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80"
           alt="الشفافية والخصوصية والمسؤولية في الذكاء الاصطناعي"
         />
@@ -69,7 +87,6 @@
       </div>
     </section>
 
-    <!-- التحيز والخصوصية -->
     <section id="biasSection" class="reveal">
       <div class="section-header">
         <h3>1. التحيز الخوارزمي والخصوصية</h3>
@@ -118,7 +135,6 @@
       </div>
     </section>
 
-    <!-- الشفافية والمسؤولية -->
     <section id="transparencySection" class="reveal">
       <div class="section-header">
         <h3>2. الشفافية والمسؤولية</h3>
@@ -167,7 +183,6 @@
       </div>
     </section>
 
-    <!-- جدول مقارنة المحور الرابع -->
     <section class="reveal">
       <div class="section-header">
         <h3>جدول القضايا الأخلاقية وضوابط الحد منها</h3>
@@ -214,7 +229,6 @@
       </div>
     </section>
 
-    <!-- اختبار تفاعلي للمحور الرابع -->
     <section class="card reveal" style="margin-top:2rem;">
       <span class="card-tag">🧪 اختبر فهمك للمحور الرابع</span>
       <h4>سؤال مراجعة حول التحيز والشفافية والمسؤولية</h4>
