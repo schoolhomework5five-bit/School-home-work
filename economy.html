@@ -9,15 +9,34 @@
 <body>
   <div class="bg-grid"></div>
 
-  <!-- شريط التنقل الموحد -->
+  <div id="mobileDrawerBackdrop" class="mobile-drawer-backdrop"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="القائمة الجانبية">
+    <div class="drawer-header">
+      <strong>قائمة المنصة</strong>
+      <button type="button" id="drawerCloseBtn" class="drawer-close" aria-label="إغلاق القائمة">✕</button>
+    </div>
+    <div id="drawerUserArea"></div>
+    <ul class="drawer-nav">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="evolution.html">1. التطور والقدرات</a></li>
+      <li><a href="sectors.html">2. الصحة والتعليم والنقل</a></li>
+      <li><a href="economy.html">3. الصناعة والمال والوظائف</a></li>
+      <li><a href="ethics.html">4. الأخلاق والخصوصية</a></li>
+      <li><a href="laws.html">5. القوانين والفريق</a></li>
+    </ul>
+  </aside>
+
   <header class="navbar">
-    <a href="index.html" class="brand">
-      <div class="brand-icon">AI</div>
-      <div class="brand-text">
-        <h1>مدرسة عمرو عبد العزيز شعير</h1>
-        <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
-      </div>
-    </a>
+    <div class="nav-right-group">
+      <button type="button" id="hamburgerBtn" class="hamburger-btn" aria-label="فتح القائمة">☰</button>
+      <a href="index.html" class="brand">
+        <div class="brand-icon">AI</div>
+        <div class="brand-text">
+          <h1>مدرسة عمرو عبد العزيز شعير</h1>
+          <span>البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي</span>
+        </div>
+      </a>
+    </div>
 
     <nav>
       <ul class="nav-links">
@@ -30,13 +49,12 @@
       </ul>
     </nav>
 
-    <div id="userBadgeArea"></div>
+    <div id="userBadgeArea" class="desktop-auth-area"></div>
   </header>
 
   <main class="container">
     <div id="protectedNotice"></div>
 
-    <!-- مقدمة المحور الثالث -->
     <section class="hero reveal visible" style="padding-bottom:2rem;">
       <div>
         <div class="school-pill">🏭 المحور الثالث • 3- استخدامه في الصناعة والمال والوظائف</div>
@@ -46,7 +64,7 @@
           التجميع الذكية والتنبؤ بأعطال المعدات، إلى رصد العمليات المالية المشبوهة وإعادة
           توصيف الأدوار الوظيفية والمهارات المطلوبة في سوق العمل الحديث.
         </p>
-        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <div style="display:flex; gap:0.85rem; flex-wrap:wrap;">
           <a href="#industrySection" class="btn-primary">الصناعة والإنتاج</a>
           <a href="#financeSection" class="btn-outline">القطاع المالي</a>
           <a href="#jobsSection" class="btn-outline">الوظائف والمهارات</a>
@@ -56,7 +74,7 @@
       <div class="card" style="padding:1.2rem;">
         <img
           class="card-img"
-          style="height:240px; margin-bottom:0.9rem;"
+          style="height:230px; margin-bottom:0.9rem;"
           src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80"
           alt="الذكاء الاصطناعي في الصناعة والمال والوظائف"
         />
@@ -69,7 +87,6 @@
       </div>
     </section>
 
-    <!-- أولاً: الصناعة -->
     <section id="industrySection" class="reveal">
       <div class="section-header">
         <h3>1. استخدام الذكاء الاصطناعي في الصناعة</h3>
@@ -96,7 +113,7 @@
             <h4>فحص المنتجات بسرعة ودقة عالية</h4>
             <p>
               تستطيع أنظمة الرؤية الحاسوبية فحص آلاف الوحدات الإنتاجية لاكتشاف العيوب السطحية أو
-              الأخطاء dimensional الدقيقة التي قد تفوت العين البشرية مع الوقت والإرهاق.
+              الأخطاء الدقيقة التي قد تفوت العين البشرية مع الوقت والإرهاق.
             </p>
           </div>
           <span style="color:var(--accent); font-size:0.85rem; font-weight:700;">الأثر: اتساق أعلى في الجودة</span>
@@ -116,7 +133,6 @@
       </div>
     </section>
 
-    <!-- ثانياً: المال -->
     <section id="financeSection" class="reveal">
       <div class="section-header">
         <h3>2. استخدام الذكاء الاصطناعي في القطاع المالي</h3>
@@ -162,7 +178,6 @@
       </div>
     </section>
 
-    <!-- ثالثاً: الوظائف -->
     <section id="jobsSection" class="reveal">
       <div class="section-header">
         <h3>3. تأثير الذكاء الاصطناعي في الوظائف وسوق العمل</h3>
@@ -209,7 +224,6 @@
       </div>
     </section>
 
-    <!-- جدول مقارنة المحور الثالث -->
     <section class="reveal">
       <div class="section-header">
         <h3>جدول تحليلي للصناعة والمال والوظائف</h3>
@@ -250,7 +264,6 @@
       </div>
     </section>
 
-    <!-- اختبار تفاعلي للمحور الثالث -->
     <section class="card reveal" style="margin-top:2rem;">
       <span class="card-tag">🧪 اختبر فهمك للمحور الثالث</span>
       <h4>سؤال مراجعة حول الصناعة والمال والوظائف</h4>
